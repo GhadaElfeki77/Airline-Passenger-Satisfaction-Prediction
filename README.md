@@ -129,7 +129,7 @@ Data Analyst | Machine Learning Enthusiast | Python Developer
 
 🐙 GitHub: https://github.com/GhadaElfeki77
 
-📊 Kaggle: https://www.kaggle.com/ghadaelfeki (under construction)
+📊 Kaggle: [https://www.kaggle.com/code/ghadaelfeki/notebookairplaneservices-project-gh]
 
 ⭐ If you found this project useful, consider giving the repository a star on GitHub!
 
